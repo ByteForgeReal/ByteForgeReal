@@ -1,16 +1,14 @@
-## Hi there 👋
+# ⚒️ ByteForge: Engineered for Performance
 
-<!--
-**ByteForgeReal/ByteForgeReal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I specialize in low-level system interactions and high-efficiency automation. My work bridges the gap between high-level data logic and system-level performance.
 
-Here are some ideas to get you started:
+### 🚀 Current Projects
+- **LeadGen-Sniper V3**: A high-speed lead enrichment and business intelligence engine.
+- **Process Sentinel**: A C++ security monitor using WinAPI for real-time process auditing.
+- **Zero-Knowledge Vault**: A hybrid security tool for encrypted data management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tech Stack
+- **Languages**: C++, Python, Lua, Assembly (x86/x64)
+- **Focus**: Windows Internal, Automation, Reverse Engineering, API Hooking
+
+"If it isn't optimized, it isn't finished."
